@@ -1,0 +1,6 @@
+{
+  "name": "Persiapan PSAS — Koding dan KA Kelas X",
+  "description": "Multimedia Pembelajaran Interaktif (MPI) Persiapan PSAS mata pelajaran Koding dan Kecerdasan Artifisial Fase E Kelas X SMA Negeri 1 Kersana: Bab 1 Berpikir Komputasional dan Bab 2 Algoritma & Pemrograman Lanjut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
